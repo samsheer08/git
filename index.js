@@ -1,0 +1,1 @@
+console.log("Be consistent to the course")
